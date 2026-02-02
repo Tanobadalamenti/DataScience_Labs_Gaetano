@@ -1,0 +1,10 @@
+data/
+img/
+Relazione/
+__pycache__/
+
+*.csv
+*.pkl
+*.pth
+*.mat
+*.xyz
